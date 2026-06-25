@@ -1,0 +1,10 @@
+{
+  "name": "Stowe Packing App",
+  "short_name": "Stowe",
+  "description": "A calm, smart packing list for every kind of trip.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f3ec",
+  "theme_color": "#455b46",
+  "icons": []
+}
